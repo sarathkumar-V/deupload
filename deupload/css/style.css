@@ -1,0 +1,219 @@
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* Common Class */
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn {
+      padding: 12px 20px;
+}
+.my-btn-primary {
+    background-color: #651FFF;
+    color: #ffffff;
+}
+.my-btn-primary:hover {
+    background-color: #5100ff;
+    color: #ffffff;
+}
+
+.text-color {
+    color: #651FFF;
+}
+
+.badge {
+    padding: 15px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.badge-primary {
+    background-color: #ECECFE;
+    color: #651FFF;
+}
+.badge-secondary {
+    background-color: #E0F7FA;
+    color: #22D3EE;
+}
+
+/* Banner  */
+.banner {
+    padding: 100px 0px;
+    background-color: #EBE5FA;
+}
+
+.banner h2 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+/* Banner bottom */
+.banner-bottom {
+    padding: 100px 0px;
+}
+
+/* Lighting */
+.lighting {
+    padding: 100px 0px;
+}
+
+.lighting .sec-heading h3,
+.team .sec-heading h3 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.lighting > div > div:nth-child(2) > div > div{
+    background-color: #651FFF;
+    padding: 70px 50px;
+    color: #ffffff;
+    border-radius: 20px;
+}
+
+.lighting > div > div:nth-child(2) > div  a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.lighting > div > div:nth-child(2) > div h4 {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+/* team section */
+.team {
+    padding: 100px 0px;
+}
+
+.team-wrapper img {
+    width: 100%;
+}
+
+.team-wrapper > div:nth-child(1) > div:nth-child(1) > div {
+    background-color: #FFF7ED;
+}
+.team-wrapper > div:nth-child(1) > div:nth-child(2) > div {
+    background-color: #E0F7FA;
+}
+
+.team-wrapper >div:nth-child(1) > div> div {
+    padding: 50px 50px 0px 50px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+}
+.team-wrapper >div > div > div h4,
+.team-wrapper >div:nth-child(2) > div >  h4{
+   font-size:2.7rem ;
+   font-weight: 700;
+}
+.team-wrapper >div:nth-child(2) {
+    background-color: #ECECFE;
+    border-radius: 20px;
+    padding: 50px;
+}
+
+/* Decentralized */
+.decentralized {
+    padding: 100px 0px;
+}
+.decentralized-wrapper > div > div:nth-child(1) h3 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+.decentralized-wrapper > div > div:nth-child(2) h4 {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+.decentralized-wrapper .blue {
+    color: #00E5FF;
+}
+.decentralized-wrapper .green {
+    color: #34D399;
+}
+
+.decentralized-wrapper > div > div:nth-child(2) >div >div {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 24px 0px rgba(0, 0, 0 , 0.2);
+}
+
+
+/* pricing */
+.pricing {
+    padding: 100px 0px;
+    background: linear-gradient(180deg, #00E5FF 60%, #ffffff 40%);
+}
+
+.pricing .sec-heading {
+    padding: 0px 0px 100px 0px;
+    text-align: center;
+}
+
+.pricing .sec-heading h3 {
+        font-size: 3rem;
+    font-weight: 700;
+}
+
+.pricing-wrapper > div > div:nth-child(1) > div {
+    background-color: #ffffff;
+    padding: 60px;
+    border-radius: 20px;
+}
+
+.pricing-wrapper > div > div:nth-child(1) h4 ,
+.pricing-wrapper > div > div:nth-child(2) h4{
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.pricing-wrapper > div > div:nth-child(1) h3,
+.pricing-wrapper > div > div:nth-child(2) h3 {
+    font-size: 3.87rem;
+    font-weight: 700;
+}
+
+.pricing-wrapper > div > div:nth-child(2) >div {
+    background-color: #651FFF;
+    padding: 60px;
+    color: #ffffff;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+
+@media only screen and (min-width: 798px) {
+    .line-break {
+        display: block;
+    }
+}
+@media only screen and (max-width: 798px) {
+    .btn {
+      padding: 12px 10px;
+}
+
+/* banner */
+.banner h2  {
+    font-size : 3rem;
+}
+
+/* team */
+.team-wrapper >div > div > div h4,
+.team-wrapper >div:nth-child(2) > div >  h4 {
+    font-size: 2rem;
+}
+
+.lighting .sec-heading h3, .team .sec-heading h3,
+.decentralized-wrapper > div > div:nth-child(1) h3 {
+    font-size: 2.8rem;
+}
+
+}
